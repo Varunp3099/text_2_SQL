@@ -1,0 +1,12 @@
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+data/*.sql
+
+# Virtual env
+venv/
+
+# Environment
+.env

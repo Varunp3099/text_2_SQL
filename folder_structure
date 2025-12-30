@@ -1,0 +1,27 @@
+text_to_sql_explainable/
+│
+├── app/
+│   ├── main.py
+│   ├── routes/
+│   │   └── query.py
+│   ├── services/
+│   │   ├── llm_engine.py
+│   │   ├── intent_parser.py
+│   │   ├── schema_linker.py
+│   │   ├── sql_generator.py
+│   │   ├── sql_validator.py
+│   │   └── explanation.py
+│   ├── db/
+│   │   ├── connection.py
+│   │   └── schema_loader.py
+│   └── utils/
+│       └── logger.py
+├── ui/
+│   └── streamlit_app.py
+├── data/
+│   └── sample_db.sql
+├── evaluation/
+│   └── metrics.py
+├── requirements.txt
+├── README.md
+└── .env

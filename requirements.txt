@@ -1,0 +1,35 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Environment Variables
+python-dotenv
+pydantic
+
+# NLP
+spacy
+nltk
+sentence-transformers
+transformers
+torch
+
+# LLM API
+openai
+
+# SQL parsing & validation
+sqlglot
+
+# UI
+streamlit
+
+# Data Handling
+pandas
+numpy
+
+# Optional Utilities
+tqdm
+loguru
